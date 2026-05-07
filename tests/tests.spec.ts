@@ -32,7 +32,7 @@ test.describe('Airport Gap API Tests', () => {
   expect(thirdAirport.attributes.city).toBe('Mount Hagen');
   });
 
-  test('Validate last three airports on the last page', async ({ request }) => {
+  test('Validate first three airports on the last page', async ({ request }) => {
     // Get all airports
     const response = await request.get('https://airportgap.com/api/airports');
     expect(response.status()).toBe(200);
